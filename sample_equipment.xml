@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Tool DisplayName="PPDT-B" Description="Pipe Detection Tool" ProgId="Slb.EPDT.WlTool">
+  <SubEquips>
+    <DHEquip DefaultCode="AH-471" DHEquipType="Segment" ProgId="Slb.TopAdapter.AH471">
+      <Element DefaultCode="AH-471" Image="AH-471.svg" ProgId="Slb.TopAdapter.AH471" />
+    </DHEquip>
+    <DHEquip DefaultCode="CTL43C-K" DHEquipType="Segment" Alias="CTL43C-K_Centralizer" ProgId="Slb.GW.CTL43CK">
+      <Element DefaultCode="CTL43C-K" Image="CTL43C-K.svg" ProgId="Slb.GW.CTL43CK" />
+    </DHEquip>
+    <DHEquip DefaultCode="PPDT-B" DHEquipType="Segment" IsMainSegment="true" ProgId="Slb.EPDT.WlToolSegment">
+      <Element DefaultCode="PPDT-B" Image="PPDT-B.svg" IsMainElement="true" ProgId="Slb.EPDT.WlToolElement" />
+    </DHEquip>
+    <DHEquip DefaultCode="BNS-43C-B" DHEquipType="Segment" ProgId="Slb.GW.BNS.43CB">
+      <Element DefaultCode="BNS-43C-B" Image="BNS-43C-B.svg" ProgId="Slb.GW.BNS.43CB" />
+    </DHEquip>
+  </SubEquips>
+  
+  <!-- Tool-level properties -->
+  <Property OwnerEquip="" Code="EP_FILE_CODE" DisplayName="File Code" Value="PPDT-B" DataType="string" />
+  
+  <!-- AH-471 Adapter properties -->
+  <Property OwnerEquip="AH-471:AH-471" Code="EP_LENGTH" DisplayName="Length" Value="0.098298" Unit="m" DataType="double" />
+  <Property OwnerEquip="AH-471:AH-471" Code="EP_OUTER_DIAMETER" DisplayName="OD" Value="42.8752" Unit="mm" DataType="double" />
+  <Property OwnerEquip="AH-471:AH-471" Code="EP_WEIGHT" DisplayName="Weight" Value="1.45" Unit="kg" DataType="double" />
+  <Property OwnerEquip="AH-471:AH-471" Code="EP_MAX_TEMP" DisplayName="Max Temperature" Value="175" Unit="degC" DataType="double" />
+  <Property OwnerEquip="AH-471:AH-471" Code="EP_MAX_PRESSURE" DisplayName="Max Pressure" Value="137895" Unit="kPa" DataType="double" />
+  
+  <!-- CTL43C-K Centralizer properties -->
+  <Property OwnerEquip="CTL43C-K:CTL43C-K" Code="EP_LENGTH" DisplayName="Length" Value="0.9398" Unit="m" DataType="double" />
+  <Property OwnerEquip="CTL43C-K:CTL43C-K" Code="EP_OUTER_DIAMETER" DisplayName="OD" Value="42.8752" Unit="mm" DataType="double" />
+  <Property OwnerEquip="CTL43C-K:CTL43C-K" Code="EP_WEIGHT" DisplayName="Weight" Value="14" Unit="kg" DataType="double" />
+  <Property OwnerEquip="CTL43C-K:CTL43C-K" Code="EP_MAX_TEMP" DisplayName="Max Temperature" Value="175" Unit="degC" DataType="double" />
+  
+  <!-- PPDT-B Main element properties -->
+  <Property OwnerEquip="PPDT-B:PPDT-B" Code="EP_LENGTH" DisplayName="Length" Value="2.228088" Unit="m" DataType="double" />
+  <Property OwnerEquip="PPDT-B:PPDT-B" Code="EP_OUTER_DIAMETER" DisplayName="OD" Value="50.8" Unit="mm" DataType="double" />
+  <Property OwnerEquip="PPDT-B:PPDT-B" Code="EP_WEIGHT" DisplayName="Weight" Value="14.51" Unit="kg" DataType="double" />
+  <Property OwnerEquip="PPDT-B:PPDT-B" Code="EP_MAX_TEMP" DisplayName="Max Temperature" Value="176.67" Unit="degC" DataType="double" />
+  <Property OwnerEquip="PPDT-B:PPDT-B" Code="EP_MAX_PRESSURE" DisplayName="Max Pressure" Value="137895" Unit="kPa" DataType="double" />
+  
+  <!-- BNS-43C-B Bottom Nose properties -->
+  <Property OwnerEquip="BNS-43C-B:BNS-43C-B" Code="EP_LENGTH" DisplayName="Length" Value="0.177" Unit="m" DataType="double" />
+  <Property OwnerEquip="BNS-43C-B:BNS-43C-B" Code="EP_OUTER_DIAMETER" DisplayName="OD" Value="42.8752" Unit="mm" DataType="double" />
+  <Property OwnerEquip="BNS-43C-B:BNS-43C-B" Code="EP_WEIGHT" DisplayName="Weight" Value="1.31" Unit="kg" DataType="double" />
+</Tool>

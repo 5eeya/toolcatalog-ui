@@ -1,0 +1,450 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Tool xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" DisplayName="TeleScope" Description="TeleScope 675 IWOB" WafeTypeMask="0" xmlns="Slb.Maxwell.ToolCatalog">
+  <SubEquips>
+    <DHEquip DefaultCode="TELE675-IWOB" DefaultInstanceCount="1" DHEquipType="Segment" ConnectionType="Inline" IsMainSegment="true">
+      <Element DefaultCode="MSSU675" DefaultInstanceCount="1" WafeTypeMask="0" ConnectionType="Inline" Image="MSSU675.svg" />
+      <Element DefaultCode="Upper Extender" DefaultInstanceCount="1" WafeTypeMask="0" ConnectionType="Inside" RefEquip="TELE675-IWOB:MSSU675" LinearOffset="0" AngularOffset="0" Image="Upper Extender.svg" />
+      <Element DefaultCode="MDC675-IWOB" DefaultInstanceCount="1" WafeTypeMask="0" ConnectionType="Inline" Image="MDC675-IWOB.svg" IsMainElement="true" />
+      <Element DefaultCode="MMA" DefaultInstanceCount="1" WafeTypeMask="0" ConnectionType="Inside" RefEquip="TELE675-IWOB:MDC675-IWOB" LinearOffset="0" AngularOffset="0" Image="MMA.svg" />
+      <Element DefaultCode="MDI" DefaultInstanceCount="1" WafeTypeMask="0" ConnectionType="Inside" RefEquip="TELE675-IWOB:MDC675-IWOB" LinearOffset="0" AngularOffset="0" Image="MDI.svg" />
+      <Element DefaultCode="PEMPTY" DefaultInstanceCount="1" WafeTypeMask="0" ConnectionType="Inside" RefEquip="TELE675-IWOB:MDC675-IWOB" LinearOffset="0" AngularOffset="0" Image="PEMPTY.svg" />
+      <Element DefaultCode="PMEA" DefaultInstanceCount="1" WafeTypeMask="0" ConnectionType="Inside" RefEquip="TELE675-IWOB:MDC675-IWOB" LinearOffset="0" AngularOffset="0" Image="PMEA.svg" />
+      <Element DefaultCode="MTA" DefaultInstanceCount="1" WafeTypeMask="0" ConnectionType="Inside" RefEquip="TELE675-IWOB:MDC675-IWOB" LinearOffset="0" AngularOffset="0" Image="MTA.svg" />
+      <Element DefaultCode="MTK675-IWOB" DefaultInstanceCount="1" WafeTypeMask="0" ConnectionType="Inside" RefEquip="TELE675-IWOB:MDC675-IWOB" LinearOffset="0" AngularOffset="0" Image="MTK675-IWOB.svg" />
+      <Element DefaultCode="MWA" DefaultInstanceCount="1" WafeTypeMask="0" ConnectionType="Inside" RefEquip="TELE675-IWOB:MDC675-IWOB" LinearOffset="0" AngularOffset="0" Image="MWA.svg" />
+      <Element DefaultCode="MSSD675" DefaultInstanceCount="1" WafeTypeMask="0" ConnectionType="Inline" Image="MSSD675.svg" />
+      <Element DefaultCode="Lower Extender" DefaultInstanceCount="1" WafeTypeMask="0" ConnectionType="Inside" RefEquip="TELE675-IWOB:MSSD675" LinearOffset="0" AngularOffset="0" Image="Lower Extender.svg" />
+      <Element DefaultCode="PMGD" DefaultInstanceCount="0" WafeTypeMask="0" ConnectionType="Inside" RefEquip="TELE675-IWOB:MDC675-IWOB" LinearOffset="4.42" AngularOffset="0" />
+      <Element DefaultCode="PMGR" DefaultInstanceCount="0" WafeTypeMask="0" ConnectionType="Inside" RefEquip="TELE675-IWOB:MDC675-IWOB" LinearOffset="4.42" AngularOffset="0" />
+      <Element DefaultCode="PMVC" DefaultInstanceCount="0" WafeTypeMask="0" ConnectionType="Inside" RefEquip="TELE675-IWOB:MDC675-IWOB" LinearOffset="4.42" AngularOffset="0" />
+      <DefaultSensor Code="PowerPulseTORSensor" Name="DTOR" GroupName="IWOB" OffsetFromSegmentBottom="1.02108" OwnerEquip="TELE675-IWOB:MWA" />
+      <DefaultSensor Code="PowerPulseWOBSensor" Name="DWOB" GroupName="IWOB" OffsetFromSegmentBottom="1.02108" OwnerEquip="TELE675-IWOB:MWA" />
+      <DefaultSensor Code="PowerPulseDNISurveySensor" Name="Survey" GroupName="D&amp;I" OffsetFromSegmentBottom="4.273296" OwnerEquip="TELE675-IWOB:MDI" />
+      <DefaultSensor Code="PowerPulseDNITempSensor" Name="Temperature" GroupName="D&amp;I" OffsetFromSegmentBottom="4.273296" OwnerEquip="TELE675-IWOB:MDI" />
+      <DefaultSensor Code="PowerPulseROPSensor" Name="ROP" GroupName="ROP" OffsetFromSegmentBottom="1.923288" OwnerEquip="TELE675-IWOB:MDC675-IWOB" />
+    </DHEquip>
+    <DHEquip DefaultCode="PMGD" DefaultInstanceCount="0" DHEquipType="Segment" ConnectionType="Inside" RefEquip="MDC675-IWOB" LinearOffset="4.42" AngularOffset="0" />
+    <DHEquip DefaultCode="PMGR" DefaultInstanceCount="0" DHEquipType="Segment" ConnectionType="Inside" RefEquip="MDC675-IWOB" LinearOffset="4.42" AngularOffset="0" />
+    <DHEquip DefaultCode="PMVC" DefaultInstanceCount="0" DHEquipType="Segment" ConnectionType="Inside" RefEquip="MDC675-IWOB" LinearOffset="4.42" AngularOffset="0" />
+  </SubEquips>
+  <Property OwnerEquip="PEMPTY,PMGD,PMGR,PMVC" Code="SelectionType" DisplayName="MEA Cartridge" IsReadOnly="false" AffectConfig="true">
+    <ValueOptions>
+      <ValueOption Value="PEMPTY" IsDefault="true" RepresentEquipments="PEMPTY" />
+      <ValueOption Value="PMGD" RepresentEquipments="PMGD" />
+      <ValueOption Value="PMGR" RepresentEquipments="PMGR" />
+      <ValueOption Value="PMVC" RepresentEquipments="PMVC" />
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="" Code="EP_CUST_EQP_TYPE" DisplayName="Type" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+  <Property OwnerEquip="" Code="EP_FILTER_OD" DisplayName="Filter OD" Value="171.45" DefaultValue="171.45" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+  <Property OwnerEquip="" Code="EP_FISH_NECK_LENGTH" DisplayName="Fishing Neck Length" LimitLow="0" LimitHigh="10.57656" Unit="m" UnitQuantity="Length" DataType="double" IsReadOnly="false" />
+  <Property OwnerEquip="" Code="EP_FISH_NECK_OD" DisplayName="Fishing Neck OD" LimitLow="162.30599999999998" LimitHigh="187.706" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:PEMPTY,TELE675-IWOB:PMGD,TELE675-IWOB:PMGR,TELE675-IWOB:PMVC" Code="SelectionType" DisplayName="MEA Cartridge" IsReadOnly="false" AffectConfig="true">
+    <ValueOptions>
+      <ValueOption Value="PEMPTY" IsDefault="true" RepresentEquipments="TELE675-IWOB:PEMPTY" />
+      <ValueOption Value="PMGD" RepresentEquipments="TELE675-IWOB:PMGD" />
+      <ValueOption Value="PMGR" RepresentEquipments="TELE675-IWOB:PMGR">
+        <SensorConfig>
+          <Sensor Code="PowerPulseGRSensor" Name="GR" OffsetFromSegmentBottom="3.6271199999999997" OwnerEquip="TELE675-IWOB:PMGR" />
+        </SensorConfig>
+      </ValueOption>
+      <ValueOption Value="PMVC" RepresentEquipments="TELE675-IWOB:PMVC">
+        <SensorConfig>
+          <Sensor Code="PowerPulseVIBSensor" Name="Vibration" OffsetFromSegmentBottom="3.270504" OwnerEquip="TELE675-IWOB:PMVC" />
+        </SensorConfig>
+      </ValueOption>
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB" Code="BOT_SAVSUB_LEN" DisplayName="Lower Saver Sub Length" Value="0.6096" DefaultValue="0.6096" Unit="m" UnitQuantity="Length" DataType="float" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="S:0" DefaultValue="S:0" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB" Code="TOP_SAVSUB_LEN" DisplayName="Upper Saver Sub Length" Value="0.6096" DefaultValue="0.6096" Unit="m" UnitQuantity="Length" DataType="float" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB" Code="TOTAL_SHOCKS" DisplayName="Total Shocks" LimitLow="0" UnitQuantity="Unitless" DataType="float" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB" Code="EP_CUST_EQP_TYPE" DisplayName="Type" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB" Code="EP_ROP_TO_TOOL_BTM" DisplayName="ROP to Tool Bottom" Value="1.923288" DefaultValue="1.923288" LimitLow="0.6096" LimitHigh="3.048" Unit="m" UnitQuantity="Length" DataType="double" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB" Code="COMB_TOOL_LEN" DisplayName="Total Length" Value="8.86968" DefaultValue="8.86968" LimitLow="6.7055997848510742" LimitHigh="10.363200187683106" WarningHigh="9.99743938446045" Unit="m" UnitQuantity="Length" DataType="float" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_BLADE_OD" DisplayName="Blade OD" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_BOT_CONN_TYPE" DisplayName="Bottom Connection" Value="DNM_CON_TYPE_UNSPECIFIED" UnitQuantity="Unitless" DataType="string" IsReadOnly="false">
+    <ValueOptions>
+      <ValueOption Value="DNM_CON_TYPE_UNSPECIFIED" IsDefault="true" />
+      <ValueOption Value="DNM_CON_TYPE_5_5_API_FULLHOLE" />
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_SERIAL_NUMBER" DisplayName="Serial Number" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_STAB_BLADE_LENGTH" DisplayName="Blade Length" Unit="m" UnitQuantity="Length" DataType="double" IsReadOnly="false" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_TOP_CONN_TYPE" DisplayName="Top Connection" Value="DNM_CON_TYPE_UNSPECIFIED" UnitQuantity="Unitless" DataType="string" IsReadOnly="false">
+    <ValueOptions>
+      <ValueOption Value="DNM_CON_TYPE_UNSPECIFIED" IsDefault="true" />
+      <ValueOption Value="DNM_CON_TYPE_5_5_API_FULLHOLE" />
+      <ValueOption Value="DNM_CON_TYPE_4_5_IF" />
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_VOLUME" DisplayName="Volume" Value="0.0140737495611851" DefaultValue="0.0140737495611851" Unit="m3" UnitQuantity="Volume" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_WEIGHT" DisplayName="Weight" Value="68.0388555" DefaultValue="68.0388555" Unit="kg" UnitQuantity="Mass" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_LENGTH" DisplayName="Length" Value="0.6096" DefaultValue="0.6096" LimitLow="0.1524" LimitHigh="1.8288000000000002" WarningLow="0.3048" WarningHigh="1.524" Unit="m" UnitQuantity="Length" DataType="double" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_OUTER_DIAMETER" DisplayName="OD" Value="171.45" DefaultValue="171.45" LimitLow="158.75" LimitHigh="184.14999999999998" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_CUST_EQP_TYPE" DisplayName="Type" Value="PowerPulseMSSUElement" DefaultValue="PowerPulseMSSUElement" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_FILE_CODE" DisplayName="File Code" Value="MSSA" DefaultValue="MSSA" UnitQuantity="Unitless" DataType="string" IsReadOnly="false">
+    <ValueOptions>
+      <ValueOption Value="MSSA" IsDefault="true" Description="Uphole Saver Sub" />
+      <ValueOption Value="MSSA-BB" Description="Inconel, 5 1/2&quot; FH Box x 5 1/2&quot; FH Pin">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="98.425" DefaultValue="98.425" LimitLow="92.074999999999989" LimitHigh="104.77499999999999" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="MSSA-BC" Description="Non-mag, 5 1/2&quot; FH Box x 5 1/2&quot; FH Pin">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="98.425" DefaultValue="98.425" LimitLow="92.074999999999989" LimitHigh="104.77499999999999" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="MSSA-CB" Description="Inconel, 4 1/2&quot; IF Box x 5 1/2&quot; FH Pin">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="98.425" DefaultValue="98.425" LimitLow="92.074999999999989" LimitHigh="104.77499999999999" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="MSSA-CC" Description="Non-mag, 4 1/2&quot; IF Box x 5 1/2&quot; FH Pin">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="98.425" DefaultValue="98.425" LimitLow="92.074999999999989" LimitHigh="104.77499999999999" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="MSSA-DB" Description="Inconel, 4 1/2&quot; IF Pin x 5 1/2&quot; FH Pin">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="86.3600024223328" DefaultValue="86.3600024223328" LimitLow="80.010002422332761" LimitHigh="92.710002422332764" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="MSSA-DC" Description="Non-mag, 4 1/2&quot; IF Pin x 5 1/2&quot; FH Pin">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="86.3600024223328" DefaultValue="86.3600024223328" LimitLow="80.010002422332761" LimitHigh="92.710002422332764" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="MSSA-EB" Description="Inconel, 5 1/2&quot; FH Pin x 5 1/2&quot; FH Pin">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="98.425" DefaultValue="98.425" LimitLow="92.074999999999989" LimitHigh="104.77499999999999" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="MSSA-EC" Description="Non-mag, 5 1/2&quot; FH Pin x 5 1/2&quot; FH Pin">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="98.425" DefaultValue="98.425" LimitLow="92.074999999999989" LimitHigh="104.77499999999999" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_ZP_ANG_OFFSET" DisplayName="Zero Point Angular Offset" Value="0" DefaultValue="0" Unit="deg" UnitQuantity="PlaneAngle" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_ZP_LIN_OFFSET" DisplayName="Zero Point Linear Offset" Value="0" DefaultValue="0" Unit="m" UnitQuantity="Length" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="98.425" DefaultValue="98.425" LimitLow="63.5" LimitHigh="127" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:MSSU675" Code="EP_STAB_CNTR_PT_OFFS" DisplayName="Blade Mid-Point Offset" Unit="m" UnitQuantity="Length" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:Upper Extender" Code="EP_SERIAL_NUMBER" DisplayName="Serial Number" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:Upper Extender" Code="EP_CUST_EQP_TYPE" DisplayName="Type" Value="PowerPulseMEXUElement" DefaultValue="PowerPulseMEXUElement" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:Upper Extender" Code="EP_FILE_CODE" DisplayName="File Code" Value="Bullnose" DefaultValue="Bullnose" UnitQuantity="Unitless" DataType="string" IsReadOnly="false">
+    <ValueOptions>
+      <ValueOption Value="Bullnose" IsDefault="true" Description="Bullnose for D&amp;I only mode">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="C:10" DefaultValue="C:10" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="MEXM-AA" Description="Extender Uphole, Long">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="C:10" DefaultValue="C:10" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="MEXM-BA" Description="Extender Uphole, Medium">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="C:10" DefaultValue="C:10" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="MEXM-CA" Description="Extender Uphole, Short">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="C:10" DefaultValue="C:10" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="MEXM-DA" Description="Extender Uphole, Extra Long">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="C:10" DefaultValue="C:10" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+        </PropertyConfig>
+      </ValueOption>
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:Upper Extender" Code="EP_ZP_ANG_OFFSET" DisplayName="Zero Point Angular Offset" Value="0" DefaultValue="0" Unit="deg" UnitQuantity="PlaneAngle" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:Upper Extender" Code="EP_ZP_LIN_OFFSET" DisplayName="Zero Point Linear Offset" Value="0" DefaultValue="0" Unit="m" UnitQuantity="Length" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="LOWER_STAB" DisplayName="Lower Stabilizer" Value="No" DefaultValue="No" UnitQuantity="Unitless" DataType="enum_string" IsReadOnly="false" IsHidden="true">
+    <ValueOptions>
+      <ValueOption Value="No" IsDefault="true">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="L:N" DefaultValue="L:N" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="Yes">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="L:N" DefaultValue="L:N" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+        </PropertyConfig>
+      </ValueOption>
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="LOWER_STAB_LEN" DisplayName="Lower Blade Length" Unit="m" UnitQuantity="Length" DataType="float" IsReadOnly="false" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="LOWER_STAB_MID" DisplayName="Lower Blade Mid-Point Offset" Unit="m" UnitQuantity="Length" DataType="float" IsReadOnly="false" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="LOWER_STAB_OD" DisplayName="Lower Blade OD" Unit="mm" UnitQuantity="CylinderDiameter" DataType="float" IsReadOnly="false" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="ROP_COLLAR_POS" DisplayName="ROP to Bottom of Collar" Value="1.313688" DefaultValue="1.313688" Unit="m" UnitQuantity="Length" DataType="float" AffectConfig="true" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="EP_CUST_EQP_TYPE" DisplayName="Type" Value="PowerPulseMDCElement" DefaultValue="PowerPulseMDCElement" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="EP_LENGTH" DisplayName="Length" Value="7.65048011627197" DefaultValue="7.65048011627197" Unit="m" UnitQuantity="Length" DataType="double" />
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="EP_ZP_ANG_OFFSET" DisplayName="Zero Point Angular Offset" Value="0" DefaultValue="0" Unit="deg" UnitQuantity="PlaneAngle" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="EP_ZP_LIN_OFFSET" DisplayName="Zero Point Linear Offset" Value="1.313688" DefaultValue="1.313688" Unit="m" UnitQuantity="Length" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="UPPER_STAB" DisplayName="Upper Stabilizer" Value="No" DefaultValue="No" UnitQuantity="Unitless" DataType="enum_string" IsReadOnly="false" IsHidden="true">
+    <ValueOptions>
+      <ValueOption Value="No" IsDefault="true">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="U:N" DefaultValue="U:N" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="Yes">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="U:N" DefaultValue="U:N" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+        </PropertyConfig>
+      </ValueOption>
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="EP_BOT_CONN_TYPE" DisplayName="Bottom Connection" Value="DNM_CON_TYPE_UNSPECIFIED" UnitQuantity="Unitless" DataType="string" IsReadOnly="false">
+    <ValueOptions>
+      <ValueOption Value="DNM_CON_TYPE_UNSPECIFIED" IsDefault="true" />
+      <ValueOption Value="DNM_CON_TYPE_5_5_API_FULLHOLE" />
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="EP_MAX_OD" DisplayName="Max OD" Value="175.005996608734" DefaultValue="175.005996608734" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="EP_MAX_PRESSURE" DisplayName="Max Pressure" Value="172368.932329209" DefaultValue="172368.932329209" Unit="kPa" UnitQuantity="Pressure" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="EP_SERIAL_NUMBER" DisplayName="Serial Number" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="EP_TOP_CONN_TYPE" DisplayName="Top Connection" Value="DNM_CON_TYPE_UNSPECIFIED" UnitQuantity="Unitless" DataType="string" IsReadOnly="false">
+    <ValueOptions>
+      <ValueOption Value="DNM_CON_TYPE_UNSPECIFIED" IsDefault="true" />
+      <ValueOption Value="DNM_CON_TYPE_5_5_API_FULLHOLE" />
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="EP_TORS_STRENGTH" DisplayName="Torsional Strength" Value="16.2698153799768" DefaultValue="16.2698153799768" Unit="kN.m" UnitQuantity="HighTorque" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="EP_WEIGHT" DisplayName="Weight" Value="945.74009145" DefaultValue="945.74009145" Unit="kg" UnitQuantity="Mass" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="UPPER_STAB_LEN" DisplayName="Upper Blade Length" Unit="m" UnitQuantity="Length" DataType="float" IsReadOnly="false" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="UPPER_STAB_MID" DisplayName="Upper Blade Mid-Point Offset" Unit="m" UnitQuantity="Length" DataType="float" IsReadOnly="false" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="UPPER_STAB_OD" DisplayName="Upper Blade OD" Unit="mm" UnitQuantity="CylinderDiameter" DataType="float" IsReadOnly="false" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="EP_FILE_CODE" DisplayName="File Code" Value="MDC-AE" DefaultValue="MDC-AE" UnitQuantity="Unitless" DataType="string" IsReadOnly="false">
+    <ValueOptions>
+      <ValueOption Value="MDC-AE" IsDefault="true" Description="MDC-AE: MDC, Box-Pin">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="C:10" DefaultValue="C:10" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="MDC-BB" Description="MDC-BB: MDC w/Align Key, Box-Pin">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="C:10" DefaultValue="C:10" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+          <Property OwnerEquip="TELE675-IWOB:MTK675-IWOB" Code="EP_FILE_CODE" DisplayName="File Code" Value="MTK_A-AF" DefaultValue="MTK_A-AF" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="MDCIS-AA" Description="MDCIS-AA: MDC w/Align Key &amp; Stab, Box-Box">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="C:11" DefaultValue="C:11" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+          <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="LOWER_STAB" DisplayName="Lower Stabilizer" Value="No" DefaultValue="No" UnitQuantity="Unitless" DataType="enum_string" IsDefault="false" IsReadOnly="false" />
+          <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="UPPER_STAB" DisplayName="Upper Stabilizer" Value="No" DefaultValue="No" UnitQuantity="Unitless" DataType="enum_string" IsDefault="false" IsReadOnly="false" />
+          <Property OwnerEquip="TELE675-IWOB:MTK675-IWOB" Code="EP_FILE_CODE" DisplayName="File Code" Value="MTK_A-AF" DefaultValue="MTK_A-AF" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="MDCIX-AB" Description="MDCIX-AB: MDC w/Align Key, No ROP, Box-Box">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="C:10" DefaultValue="C:10" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+          <Property OwnerEquip="TELE675-IWOB:MTK675-IWOB" Code="EP_FILE_CODE" DisplayName="File Code" Value="MTK_A-AF" DefaultValue="MTK_A-AF" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="MDCIX-UA" Description="MDCIX-UA: MDC w/Align Key, No ROP, P750, Box-Box">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="C:10" DefaultValue="C:10" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+          <Property OwnerEquip="TELE675-IWOB:MTK675-IWOB" Code="EP_FILE_CODE" DisplayName="File Code" Value="MTK_A-AF" DefaultValue="MTK_A-AF" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="129.768605232239" DefaultValue="129.768605232239" LimitLow="123.41860523223876" LimitHigh="136.11860523223876" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="EP_OUTER_DIAMETER" DisplayName="OD" Value="175.005996608734" DefaultValue="175.005996608734" LimitLow="168.65599660873411" LimitHigh="181.35599660873413" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:MDC675-IWOB" Code="EP_VOLUME" DisplayName="Volume" Value="0.184028222915612" DefaultValue="0.184028222915612" Unit="m3" UnitQuantity="Volume" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MMA" Code="EP_SERIAL_NUMBER" DisplayName="Serial Number" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:MMA" Code="EP_CUST_EQP_TYPE" DisplayName="Type" Value="PowerPulseMMAElement" DefaultValue="PowerPulseMMAElement" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MMA" Code="EP_FILE_CODE" DisplayName="File Code" Value="MMA" DefaultValue="MMA" UnitQuantity="Unitless" DataType="string" IsReadOnly="false">
+    <ValueOptions>
+      <ValueOption Value="MMA" IsDefault="true" Description="Modulator Assembly" />
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:MMA" Code="EP_ZP_ANG_OFFSET" DisplayName="Zero Point Angular Offset" Value="0" DefaultValue="0" Unit="deg" UnitQuantity="PlaneAngle" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MMA" Code="EP_ZP_LIN_OFFSET" DisplayName="Zero Point Linear Offset" Value="0" DefaultValue="0" Unit="m" UnitQuantity="Length" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MDI" Code="EP_MAX_TEMP" DisplayName="Max Temperature" Value="150" DefaultValue="150" Unit="degC" UnitQuantity="Temperature" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MDI" Code="EP_SERIAL_NUMBER" DisplayName="Serial Number" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:MDI" Code="EP_CUST_EQP_TYPE" DisplayName="Type" Value="PowerPulseMDIElement" DefaultValue="PowerPulseMDIElement" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MDI" Code="EP_FILE_CODE" DisplayName="File Code" Value="MDI-BC" DefaultValue="MDI-BC" UnitQuantity="Unitless" DataType="string" IsReadOnly="false">
+    <ValueOptions>
+      <ValueOption Value="MDI-BC" IsDefault="true" Description="150 C D&amp;I Cartridge" />
+      <ValueOption Value="MDI-BD" Description="175 C D&amp;I Cartridge">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB:MDI" Code="EP_MAX_TEMP" DisplayName="Max Temperature" Value="175" DefaultValue="175" Unit="degC" UnitQuantity="Temperature" DataType="double" IsHidden="true" />
+        </PropertyConfig>
+      </ValueOption>
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:MDI" Code="EP_ZP_ANG_OFFSET" DisplayName="Zero Point Angular Offset" Value="0" DefaultValue="0" Unit="deg" UnitQuantity="PlaneAngle" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MDI" Code="EP_ZP_LIN_OFFSET" DisplayName="Zero Point Linear Offset" Value="0" DefaultValue="0" Unit="m" UnitQuantity="Length" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:PEMPTY" Code="EP_SERIAL_NUMBER" DisplayName="Serial Number" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:PEMPTY" Code="EP_CUST_EQP_TYPE" DisplayName="Type" Value="PowerPulseOptElement" DefaultValue="PowerPulseOptElement" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:PEMPTY" Code="EP_FILE_CODE" DisplayName="File Code" Value="PEMPTY" DefaultValue="PEMPTY" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" IsHidden="true">
+    <ValueOptions />
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:PEMPTY" Code="EP_ZP_ANG_OFFSET" DisplayName="Zero Point Angular Offset" Value="0" DefaultValue="0" Unit="deg" UnitQuantity="PlaneAngle" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:PEMPTY" Code="EP_ZP_LIN_OFFSET" DisplayName="Zero Point Linear Offset" Value="0" DefaultValue="0" Unit="m" UnitQuantity="Length" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:PMEA" Code="EP_CUST_EQP_TYPE" DisplayName="Type" Value="PowerPulseMEAElement" DefaultValue="PowerPulseMEAElement" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:PMEA" Code="EP_ZP_ANG_OFFSET" DisplayName="Zero Point Angular Offset" Value="0" DefaultValue="0" Unit="deg" UnitQuantity="PlaneAngle" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:PMEA" Code="EP_ZP_LIN_OFFSET" DisplayName="Zero Point Linear Offset" Value="0" DefaultValue="0" Unit="m" UnitQuantity="Length" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:PMEA" Code="EP_SERIAL_NUMBER" DisplayName="Serial Number" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:PMEA" Code="EP_DH_SOFT_VERSION" DisplayName="Downhole Software" Value="{ Not Set }" DefaultValue="{ Not Set }" UnitQuantity="Unitless" DataType="string">
+    <ValueOptions>
+      <ValueOption Value="{ Not Set }" />
+      <ValueOption Value="V12.0" />
+      <ValueOption Value="V13.0" />
+      <ValueOption Value="V14.0" />
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:PMEA" Code="EP_FILE_CODE" DisplayName="File Code" Value="PMEA" DefaultValue="PMEA" UnitQuantity="Unitless" DataType="string" IsReadOnly="false">
+    <ValueOptions>
+      <ValueOption Value="PMEA" IsDefault="true" Description="Electronics Assembly" />
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:MTA" Code="EP_SERIAL_NUMBER" DisplayName="Serial Number" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:MTA" Code="EP_CUST_EQP_TYPE" DisplayName="Type" Value="PowerPulseMTAElement" DefaultValue="PowerPulseMTAElement" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MTA" Code="EP_FILE_CODE" DisplayName="File Code" Value="MTA" DefaultValue="MTA" UnitQuantity="Unitless" DataType="string" IsReadOnly="false">
+    <ValueOptions>
+      <ValueOption Value="MTA" IsDefault="true" Description="Turbine Assembly" />
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:MTA" Code="EP_ZP_ANG_OFFSET" DisplayName="Zero Point Angular Offset" Value="0" DefaultValue="0" Unit="deg" UnitQuantity="PlaneAngle" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MTA" Code="EP_ZP_LIN_OFFSET" DisplayName="Zero Point Linear Offset" Value="0" DefaultValue="0" Unit="m" UnitQuantity="Length" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MTK675-IWOB" Code="EP_SERIAL_NUMBER" DisplayName="Serial Number" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:MTK675-IWOB" Code="EP_CUST_EQP_TYPE" DisplayName="Type" Value="PowerPulseMTKElement" DefaultValue="PowerPulseMTKElement" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MTK675-IWOB" Code="EP_FILE_CODE" DisplayName="File Code" Value="MTK_A-AB" DefaultValue="MTK_A-AB" UnitQuantity="Unitless" DataType="string" IsReadOnly="false">
+    <ValueOptions>
+      <ValueOption Value="MTK_A-AB" IsDefault="true" Description="MDC Kit" />
+      <ValueOption Value="MTK_A-AF" Description="MDC w/Align Key Kit" />
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:MTK675-IWOB" Code="EP_ZP_ANG_OFFSET" DisplayName="Zero Point Angular Offset" Value="0" DefaultValue="0" Unit="deg" UnitQuantity="PlaneAngle" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MTK675-IWOB" Code="EP_ZP_LIN_OFFSET" DisplayName="Zero Point Linear Offset" Value="0" DefaultValue="0" Unit="m" UnitQuantity="Length" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MWA" Code="EP_SERIAL_NUMBER" DisplayName="Serial Number" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:MWA" Code="EP_CUST_EQP_TYPE" DisplayName="Type" Value="PowerPulseMWAElement" DefaultValue="PowerPulseMWAElement" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MWA" Code="EP_ZP_ANG_OFFSET" DisplayName="Zero Point Angular Offset" Value="0" DefaultValue="0" Unit="deg" UnitQuantity="PlaneAngle" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MWA" Code="EP_ZP_LIN_OFFSET" DisplayName="Zero Point Linear Offset" Value="0" DefaultValue="0" Unit="m" UnitQuantity="Length" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MWA" Code="EP_FILE_CODE" DisplayName="File Code" Value="MWA" DefaultValue="MWA" UnitQuantity="Unitless" DataType="string" IsReadOnly="false">
+    <ValueOptions>
+      <ValueOption Value="MWA" IsDefault="true" Description="IWOB Carrier Assembly" />
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_SERIAL_NUMBER" DisplayName="Serial Number" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_WEIGHT" DisplayName="Weight" Value="68.0388555" DefaultValue="68.0388555" Unit="kg" UnitQuantity="Mass" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_LENGTH" DisplayName="Length" Value="0.6096" DefaultValue="0.6096" LimitLow="0.1524" LimitHigh="1.8288000000000002" WarningLow="0.3048" WarningHigh="1.524" Unit="m" UnitQuantity="Length" DataType="double" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_CUST_EQP_TYPE" DisplayName="Type" Value="PowerPulseMSSDElement" DefaultValue="PowerPulseMSSDElement" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_FILE_CODE" DisplayName="File Code" Value="MSSA" DefaultValue="MSSA" UnitQuantity="Unitless" DataType="string" IsReadOnly="false">
+    <ValueOptions>
+      <ValueOption Value="MSSA" IsDefault="true" Description="Downhole Saver Sub" />
+      <ValueOption Value="MSSA-AB" Description="Inconel, 5 1/2&quot; FH Box x 4 1/2&quot; IF Pin">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="86.36" DefaultValue="86.36" LimitLow="80.009999999999991" LimitHigh="92.71" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="MSSA-AC" Description="Non-mag, 5 1/2&quot; FH Box x 4 1/2&quot; IF Pin">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="86.36" DefaultValue="86.36" LimitLow="80.009999999999991" LimitHigh="92.71" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="MSSA-BB" Description="Inconel, 5 1/2&quot; FH Box x 5 1/2&quot; FH Pin">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="98.425" DefaultValue="98.425" LimitLow="92.074999999999989" LimitHigh="104.77499999999999" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="MSSA-BC" Description="Non-mag, 5 1/2&quot; FH Box x 5 1/2&quot; FH Pin">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="98.425" DefaultValue="98.425" LimitLow="92.074999999999989" LimitHigh="104.77499999999999" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="SZR" Description="Stabilizer">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="S:1" DefaultValue="S:1" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+          <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="98.425" DefaultValue="98.425" LimitLow="92.074999999999989" LimitHigh="104.77499999999999" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+          <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_BLADE_OD" DisplayName="Blade OD" Value="209.55" DefaultValue="209.55" LimitLow="171.45" LimitHigh="565.15" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="SZR-MA" Description="Stabilizer, 8 1/2&quot; OD (MA)">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="S:1" DefaultValue="S:1" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+          <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="98.425" DefaultValue="98.425" LimitLow="92.074999999999989" LimitHigh="104.77499999999999" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+          <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_BLADE_OD" DisplayName="Blade OD" Value="215.9" DefaultValue="215.9" LimitLow="171.45" LimitHigh="571.5" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="SZR-MB" Description="Stabilizer, 8 1/2&quot; OD (MB)">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="S:1" DefaultValue="S:1" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+          <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="98.425" DefaultValue="98.425" LimitLow="92.074999999999989" LimitHigh="104.77499999999999" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+          <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_BLADE_OD" DisplayName="Blade OD" Value="215.9" DefaultValue="215.9" LimitLow="171.45" LimitHigh="571.5" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="SZR-RA" Description="Stabilizer (RA)">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="S:1" DefaultValue="S:1" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+          <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="98.425" DefaultValue="98.425" LimitLow="92.074999999999989" LimitHigh="104.77499999999999" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+          <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_BLADE_OD" DisplayName="Blade OD" Value="209.55" DefaultValue="209.55" LimitLow="171.45" LimitHigh="565.15" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="SZR-XA" Description="Stabilizer (XA)">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="S:1" DefaultValue="S:1" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+          <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="98.425" DefaultValue="98.425" LimitLow="92.074999999999989" LimitHigh="104.77499999999999" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+          <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_BLADE_OD" DisplayName="Blade OD" Value="209.55" DefaultValue="209.55" LimitLow="171.45" LimitHigh="565.15" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+      <ValueOption Value="SZR-YA" Description="Stabilizer Crossover (YA)">
+        <PropertyConfig>
+          <Property OwnerEquip="TELE675-IWOB" Code="EQUIP_CONFIG" DisplayName="Equipment Configuration" Value="S:1" DefaultValue="S:1" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+          <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="98.425" DefaultValue="98.425" LimitLow="92.074999999999989" LimitHigh="104.77499999999999" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+          <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_BLADE_OD" DisplayName="Blade OD" Value="209.55" DefaultValue="209.55" LimitLow="171.45" LimitHigh="565.15" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+        </PropertyConfig>
+      </ValueOption>
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_ZP_ANG_OFFSET" DisplayName="Zero Point Angular Offset" Value="0" DefaultValue="0" Unit="deg" UnitQuantity="PlaneAngle" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_ZP_LIN_OFFSET" DisplayName="Zero Point Linear Offset" Value="0" DefaultValue="0" Unit="m" UnitQuantity="Length" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_INNER_DIAMETER" DisplayName="ID" Value="98.425" DefaultValue="98.425" LimitLow="63.5" LimitHigh="127" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_TOP_CONN_TYPE" DisplayName="Top Connection" Value="DNM_CON_TYPE_UNSPECIFIED" UnitQuantity="Unitless" DataType="string" IsReadOnly="false">
+    <ValueOptions>
+      <ValueOption Value="DNM_CON_TYPE_UNSPECIFIED" IsDefault="true" />
+      <ValueOption Value="DNM_CON_TYPE_5_5_API_FULLHOLE" />
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_BLADE_OD" DisplayName="Blade OD" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_BOT_CONN_TYPE" DisplayName="Bottom Connection" Value="DNM_CON_TYPE_UNSPECIFIED" UnitQuantity="Unitless" DataType="string" IsReadOnly="false">
+    <ValueOptions>
+      <ValueOption Value="DNM_CON_TYPE_UNSPECIFIED" IsDefault="true" />
+      <ValueOption Value="DNM_CON_TYPE_4_5_IF" />
+      <ValueOption Value="DNM_CON_TYPE_5_5_API_FULLHOLE" />
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_STAB_BLADE_LENGTH" DisplayName="Blade Length" Unit="m" UnitQuantity="Length" DataType="double" IsReadOnly="false" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_STAB_CNTR_PT_OFFS" DisplayName="Blade Mid-Point Offset" Unit="m" UnitQuantity="Length" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_VOLUME" DisplayName="Volume" Value="0.0140737495611851" DefaultValue="0.0140737495611851" Unit="m3" UnitQuantity="Volume" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:MSSD675" Code="EP_OUTER_DIAMETER" DisplayName="OD" Value="171.45" DefaultValue="171.45" LimitLow="158.75" LimitHigh="184.14999999999998" Unit="mm" UnitQuantity="CylinderDiameter" DataType="double" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:Lower Extender" Code="EP_SERIAL_NUMBER" DisplayName="Serial Number" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" />
+  <Property OwnerEquip="TELE675-IWOB:Lower Extender" Code="EP_CUST_EQP_TYPE" DisplayName="Type" Value="PowerPulseMEXDElement" DefaultValue="PowerPulseMEXDElement" UnitQuantity="Unitless" DataType="string" IsReadOnly="false" AffectConfig="true" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:Lower Extender" Code="EP_FILE_CODE" DisplayName="File Code" Value="MEXD-BA" DefaultValue="MEXD-BA" UnitQuantity="Unitless" DataType="string" IsReadOnly="false">
+    <ValueOptions>
+      <ValueOption Value="MEXD-BA" IsDefault="true" Description="Extender Downhole" />
+      <ValueOption Value="MEXD-CA" Description="Extender Downhole, M10/Sonic" />
+      <ValueOption Value="MEXD-EA" Description="Extender Downhole, Female (EA)" />
+      <ValueOption Value="MEXD-FA" Description="Extender Downhole, Female (FA)" />
+      <ValueOption Value="MEXD-GA" Description="Extender Downhole, Female, X-tra Short" />
+      <ValueOption Value="MEXD-HA" Description="Extender Downhole, Female, XX-tra Short" />
+    </ValueOptions>
+  </Property>
+  <Property OwnerEquip="TELE675-IWOB:Lower Extender" Code="EP_ZP_ANG_OFFSET" DisplayName="Zero Point Angular Offset" Value="0" DefaultValue="0" Unit="deg" UnitQuantity="PlaneAngle" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:Lower Extender" Code="EP_ZP_LIN_OFFSET" DisplayName="Zero Point Linear Offset" Value="0" DefaultValue="0" Unit="m" UnitQuantity="Length" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:PMGD" Code="EP_ZP_ANG_OFFSET" DisplayName="Zero Point Angular Offset" Value="0" DefaultValue="0" Unit="deg" UnitQuantity="PlaneAngle" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:PMGD" Code="EP_ZP_LIN_OFFSET" DisplayName="Zero Point Linear Offset" Value="0" DefaultValue="0" Unit="m" UnitQuantity="Length" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:PMGR" Code="EP_ZP_ANG_OFFSET" DisplayName="Zero Point Angular Offset" Value="0" DefaultValue="0" Unit="deg" UnitQuantity="PlaneAngle" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:PMGR" Code="EP_ZP_LIN_OFFSET" DisplayName="Zero Point Linear Offset" Value="0" DefaultValue="0" Unit="m" UnitQuantity="Length" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:PMVC" Code="EP_ZP_ANG_OFFSET" DisplayName="Zero Point Angular Offset" Value="0" DefaultValue="0" Unit="deg" UnitQuantity="PlaneAngle" DataType="double" IsHidden="true" />
+  <Property OwnerEquip="TELE675-IWOB:PMVC" Code="EP_ZP_LIN_OFFSET" DisplayName="Zero Point Linear Offset" Value="0" DefaultValue="0" Unit="m" UnitQuantity="Length" DataType="double" IsHidden="true" />
+</Tool>

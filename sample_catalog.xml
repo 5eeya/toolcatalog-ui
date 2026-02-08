@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Catalog>
+    <Tool name="DrillBit_TypeA">
+        <!-- Input Properties (raw values) -->
+        <Property name="Length" value="100" type="double" />
+        <Property name="Diameter" value="50" type="double" />
+        <Property name="MaterialDensity" value="7.85" type="double" />
+        <Property name="MaterialCostPerKg" value="2.5" type="double" />
+        <Property name="LaborCostPerHour" value="45" type="double" />
+        <Property name="MachiningTimeMinutes" value="30" type="double" />
+        
+        <!-- Calculated Properties (formulas) -->
+        <Property name="Radius" formula="Diameter / 2" type="double" />
+        <Property name="CrossSectionArea" formula="3.14159 * Radius * Radius" type="double" />
+        <Property name="Volume" formula="CrossSectionArea * Length" type="double" />
+        <Property name="Weight" formula="Volume * MaterialDensity / 1000" type="double" />
+        
+        <!-- Cost Calculations -->
+        <Property name="MaterialCost" formula="Weight * MaterialCostPerKg" type="double" />
+        <Property name="LaborCost" formula="(MachiningTimeMinutes / 60) * LaborCostPerHour" type="double" />
+        <Property name="ManufacturingCost" formula="MaterialCost + LaborCost" type="double" />
+        
+        <!-- Final Price (with markup) -->
+        <Property name="ProfitMargin" value="0.25" type="double" />
+        <Property name="FinalPrice" formula="ManufacturingCost * (1 + ProfitMargin)" type="double" />
+    </Tool>
+    
+    <Tool name="EndMill_Standard">
+        <!-- Input Properties -->
+        <Property name="CuttingLength" value="75" type="double" />
+        <Property name="ShankLength" value="50" type="double" />
+        <Property name="CuttingDiameter" value="12" type="double" />
+        <Property name="ShankDiameter" value="12" type="double" />
+        <Property name="NumberOfFlutes" value="4" type="integer" />
+        <Property name="CoatingType" value="TiAlN" type="string" />
+        <Property name="CoatingCostFactor" value="1.35" type="double" />
+        <Property name="BaseMaterialCost" value="8.50" type="double" />
+        
+        <!-- Geometry Calculations -->
+        <Property name="TotalLength" formula="CuttingLength + ShankLength" type="double" />
+        <Property name="CuttingVolume" formula="3.14159 * (CuttingDiameter/2) * (CuttingDiameter/2) * CuttingLength" type="double" />
+        <Property name="ShankVolume" formula="3.14159 * (ShankDiameter/2) * (ShankDiameter/2) * ShankLength" type="double" />
+        <Property name="TotalVolume" formula="CuttingVolume + ShankVolume" type="double" />
+        
+        <!-- Cost -->
+        <Property name="RawMaterialCost" formula="BaseMaterialCost * (TotalVolume / 1000)" type="double" />
+        <Property name="CoatedPrice" formula="RawMaterialCost * CoatingCostFactor" type="double" />
+    </Tool>
+</Catalog>

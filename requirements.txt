@@ -1,0 +1,17 @@
+# Tool Catalog Visualizer
+# Python 3.9+ required
+
+# Web framework
+streamlit>=1.28.0
+
+# Data handling
+pandas>=2.0.0
+
+# Graph logic and analysis
+networkx>=3.1
+
+# Interactive graph visualization
+pyvis>=0.3.2
+
+# XML parsing (faster than built-in)
+lxml>=4.9.0
